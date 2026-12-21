@@ -1,0 +1,46 @@
+# Frontiertech Security Consultants
+
+> Frontiertech Consultants is a Dubai-based independent engineering consultancy licensed by Dubai Police / SIRA (Security Industry Regulatory Agency). We deliver Security Threat & Risk Assessment (STRA), Blast & Resilient Design, Physical Security Systems Design, IT/ICT/Telecom/ELV, Audio-Visual (AV), Acoustics Design, Data Centre design, and end-to-end Project Management across the UAE, GCC, Middle East, Africa, and South Asia.
+
+- Canonical URL: https://www.frontiertech.ae/
+- Headquarters: 216B, Royal Diamond Business Centre, Opp. Dubai Festival City, Umm Ramool, PO Box 18999, Dubai, United Arab Emirates
+- Email: vroberts@frontiertech.ae
+- Phone: +971 55 149 3373 | +971 4 824 7224
+- LinkedIn: https://www.linkedin.com/in/vinodroberts/
+
+## Core Engineering Disciplines
+
+1. **Security Threat & Risk Assessment (STRA / SRA)** (`https://www.frontiertech.ae/#/sra`)
+   - ISO 31000-aligned threat, vulnerability, and risk assessments, security masterplanning, and mitigation strategies for critical infrastructure, hospitality, commercial, healthcare, and government developments.
+
+2. **Blast & Resilient Design** (`https://www.frontiertech.ae/#/blastdesign`)
+   - Engineering protection against blast, drone/UAV impact, accidental explosion, and hostile vehicle attack for critical facilities and substations in the UAE and GCC, delivered with our US SDVOSB (Service-Disabled Veteran-Owned Small Business) engineering partner under UFC, GSA, ISC, ASCE 59, and IATG standards.
+
+3. **Physical Security Systems Design** (`https://www.frontiertech.ae/#/securitydesign`)
+   - Comprehensive design and SIRA approval support covering 40+ security systems and elements, including CCTV/VSS, access control, intrusion detection, perimeter security, HVM/barriers, command & control rooms, and integrated security management systems.
+
+4. **IT, ICT, Telecom & ELV Design** (`https://www.frontiertech.ae/#/it-ict-elvdesign`)
+   - Structured cabling, enterprise networking, telecom infrastructure, 26 general ELV systems, 10 specialized healthcare IT/ELV systems, and 12 smart technology / IoT automation systems, plus data centre infrastructure.
+
+5. **Audio-Visual (AV) Design** (`https://www.frontiertech.ae/#/avaudiovisualdesign`)
+   - End-to-end AV engineering across corporate, hospitality, education, courtrooms, and sports/arena venues, covering 67+ specialized AV and broadcast systems.
+
+6. **Acoustics Design** (`https://www.frontiertech.ae/#/acousticsdesigns`)
+   - Architectural, building, environmental, and MEP acoustics across 8 core disciplines, 8 noise sources, 22 building components, and 9 testing and acoustic survey services.
+
+7. **Project Management** (`https://www.frontiertech.ae/#/projectmanagement`)
+   - Full-lifecycle technical project management from concept and tender documentation through contractor evaluation, shop drawing review, testing & commissioning, and handover.
+
+## Leadership & Credentials
+
+- **Vinod Roberts** — Managing Director. PMP (PMI, USA), SIRA-certified Security Consultant (SIRA-SC), certified Security Risk Management Consultant (SRMC, PGI UK), Member of CiiSCM, Agile Scrum certified (SFC). 27+ years of experience (22+ years in Dubai) delivering major projects across the Middle East and Asia.
+- **Tresa Roberts** — Strategic Director.
+- **Regulatory Licensing**: Licensed by Dubai Police / SIRA (Security Industry Regulatory Agency).
+
+## Portfolio & Sections
+
+- About Frontiertech: https://www.frontiertech.ae/#/about
+- Featured Projects (106 documented project case studies): https://www.frontiertech.ae/#/projects
+- Leadership & Team: https://www.frontiertech.ae/#/team
+- Insights / Blog: https://www.frontiertech.ae/#/blog
+- Contact & Proposal Requests: https://www.frontiertech.ae/#/contact
