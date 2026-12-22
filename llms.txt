@@ -11,8 +11,8 @@
 
 ## Core Engineering Disciplines
 
-1. **Security Threat & Risk Assessment (STRA / SRA)** (`https://www.frontiertech.ae/#/sra`)
-   - ISO 31000-aligned threat, vulnerability, and risk assessments, security masterplanning, and mitigation strategies for critical infrastructure, hospitality, commercial, healthcare, and government developments.
+1. **Security Risk Assessment (SRA / STRA) Consultants Dubai** (`https://www.frontiertech.ae/security-risk-assessment-consultants-dubai.html` | `https://www.frontiertech.ae/#/sra`)
+   - Dubai Police / SIRA-licensed Security Risk Assessment consultants in Dubai. ISO 31000-aligned threat, vulnerability, and risk assessments, SIRA building approval studies, security masterplanning, and mitigation strategies for critical infrastructure, hospitality, commercial, healthcare, and government developments.
 
 2. **Blast & Resilient Design** (`https://www.frontiertech.ae/#/blastdesign`)
    - Engineering protection against blast, drone/UAV impact, accidental explosion, and hostile vehicle attack for critical facilities and substations in the UAE and GCC, delivered with our US SDVOSB (Service-Disabled Veteran-Owned Small Business) engineering partner under UFC, GSA, ISC, ASCE 59, and IATG standards.
@@ -23,7 +23,7 @@
 4. **IT, ICT, Telecom & ELV Design** (`https://www.frontiertech.ae/#/it-ict-elvdesign`)
    - Structured cabling, enterprise networking, telecom infrastructure, 26 general ELV systems, 10 specialized healthcare IT/ELV systems, and 12 smart technology / IoT automation systems, plus data centre infrastructure.
 
-5. **Independent Audio-Visual (AV) Design Consultancy** (`https://www.frontiertech.ae/#/avaudiovisualdesign`)
+5. **Independent Audio-Visual (AV) Design Consultancy** (`https://www.frontiertech.ae/av-design-consultants-dubai.html` | `https://www.frontiertech.ae/#/avaudiovisualdesign`)
    - Independent, design-only, vendor-neutral AV consultancy (not a systems integrator or turnkey contractor). Produces vendor-neutral AV tender packages, MEP/ELV coordination, schematics, BOQs, and design supervision across corporate, hospitality, education, courtrooms, and sports/arena venues, covering 67+ specialized AV and broadcast systems.
 
 6. **Acoustics Design** (`https://www.frontiertech.ae/#/acousticsdesigns`)
