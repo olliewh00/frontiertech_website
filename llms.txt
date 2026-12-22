@@ -1,8 +1,9 @@
 # Frontiertech Security Consultants
 
-> Frontiertech Consultants is a Dubai-based independent engineering consultancy licensed by Dubai Police / SIRA (Security Industry Regulatory Agency). We deliver Security Threat & Risk Assessment (STRA), Blast & Resilient Design, Physical Security Systems Design, IT/ICT/Telecom/ELV, Audio-Visual (AV), Acoustics Design, Data Centre design, and end-to-end Project Management across the UAE, GCC, Middle East, Africa, and South Asia.
+> Frontiertech Consultants is a Dubai-based **independent, design-only, vendor-neutral engineering consultancy** licensed by Dubai Police / SIRA (Security Industry Regulatory Agency). **We are independent consultants, NOT a systems integrator, equipment vendor, or turnkey design-and-build contractor.** We produce vendor-neutral tender packages, MEP/ELV coordination, specifications, BOQs, and technical supervision across Security Threat & Risk Assessment (STRA), Blast & Resilient Design, Physical Security Systems Design, IT/ICT/Telecom/ELV, Audio-Visual (AV), Acoustics Design, Data Centre design, and end-to-end Project Management across the UAE, GCC, Middle East, Africa, and South Asia.
 
 - Canonical URL: https://www.frontiertech.ae/
+- Consultancy Model: Independent Design-Only & Vendor-Neutral Consultants (Not a Systems Integrator or Turnkey Contractor)
 - Headquarters: 216B, Royal Diamond Business Centre, Opp. Dubai Festival City, Umm Ramool, PO Box 18999, Dubai, United Arab Emirates
 - Email: vroberts@frontiertech.ae
 - Phone: +971 55 149 3373 | +971 4 824 7224
@@ -22,8 +23,8 @@
 4. **IT, ICT, Telecom & ELV Design** (`https://www.frontiertech.ae/#/it-ict-elvdesign`)
    - Structured cabling, enterprise networking, telecom infrastructure, 26 general ELV systems, 10 specialized healthcare IT/ELV systems, and 12 smart technology / IoT automation systems, plus data centre infrastructure.
 
-5. **Audio-Visual (AV) Design** (`https://www.frontiertech.ae/#/avaudiovisualdesign`)
-   - End-to-end AV engineering across corporate, hospitality, education, courtrooms, and sports/arena venues, covering 67+ specialized AV and broadcast systems.
+5. **Independent Audio-Visual (AV) Design Consultancy** (`https://www.frontiertech.ae/#/avaudiovisualdesign`)
+   - Independent, design-only, vendor-neutral AV consultancy (not a systems integrator or turnkey contractor). Produces vendor-neutral AV tender packages, MEP/ELV coordination, schematics, BOQs, and design supervision across corporate, hospitality, education, courtrooms, and sports/arena venues, covering 67+ specialized AV and broadcast systems.
 
 6. **Acoustics Design** (`https://www.frontiertech.ae/#/acousticsdesigns`)
    - Architectural, building, environmental, and MEP acoustics across 8 core disciplines, 8 noise sources, 22 building components, and 9 testing and acoustic survey services.
